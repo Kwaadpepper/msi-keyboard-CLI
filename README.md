@@ -23,7 +23,7 @@ Then reopen your terminal, and use it via ```sudo msikeyboard -c green```
 
 ================
 ```
-     (msi-keyboard-CLI) Munsch Jeremy <jeremy.munsch@gmail.com>
+     (msi-keyboard-CLI) Munsch Jeremy
      https://github.com/Kwaadpepper/msi-keyboard-CLI
 
     usage : msibacklight section color secondary-color (optional) intensity (optional) blink (optional)

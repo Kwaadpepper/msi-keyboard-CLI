@@ -101,7 +101,7 @@ var mods = ['normal','gaming','breathe','demo','wave'];
 
 // Functions
 function printHelp () {
-    var h = '\n\t (msi-keyboard-CLI) Munsch Jeremy <jeremy.munsch@gmail.com>\n';
+    var h = '\n\t (msi-keyboard-CLI) Munsch Jeremy\n';
     h += '\t https://github.com/Kwaadpepper/msi-keyboard-CLI\n\n';
     h += '\tusage : msibacklight [section color secondary-color (optional) intensity (optional) blink (optional)]\n';
     h += '\t\tsection ('+sections.join (', ')+')\tex : left red low\n\n';
